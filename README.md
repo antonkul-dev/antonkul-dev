@@ -9,3 +9,7 @@ I'm interested in software development, operating systems and automation. In my 
 - Python
 - C
 - Bash
+
+## Links
+- [Github](github.com/antonkul-dev)
+- [Youtube](https://www.youtube.com/@antonkul-dev) 
